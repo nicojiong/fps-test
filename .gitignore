@@ -1,0 +1,9 @@
+/reports/
+/dist/
+/Tail2/ffprobe.exe
+/tests/check.txt
+*.frames.csv
+*.log.txt
+*.tmp
+*.pdb
+.vs/
